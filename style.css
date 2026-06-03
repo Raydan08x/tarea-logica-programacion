@@ -1,0 +1,78 @@
+/* NOTA PARA MÍ: Estilos globales de la página. El body es la caja principal que cubre todo. */
+body {
+    font-family: Arial, sans-serif; /* Tipo de letra limpia para que se lea bien */
+    background-color: #f0f0f0;     /* Color de fondo gris claro de la página */
+    
+    /* Uso Flexbox en el body para centrar todo el contenido en la pantalla */
+    display: flex;
+    flex-direction: column;        /* Acomoda los elementos en fila vertical (uno abajo del otro) */
+    align-items: center;           /* Centra todo horizontalmente (de izquierda a derecha) */
+    justify-content: center;        /* Centra todo verticalmente (de arriba a abajo) */
+    
+    height: 100vh;                 /* Fuerza al body a ocupar el 100% del alto de la ventana del navegador */
+    margin: 0;                     /* Quito los márgenes por defecto que trae el navegador para evitar espacio en blanco */
+}
+
+/* Estilo para el título principal */
+h1 {
+    color: #442525;                /* Color café/marrón oscuro para que combine con los botones */
+}
+
+/* Estilo para las cajas de entrada de texto (Inputs) */
+input {
+    margin: 10px;                  /* Separa cada casilla de las demás por fuera */
+    padding: 10px;                 /* Le da espacio interno al input para que el texto escrito no quede pegado al borde */
+    border: 1px solid #ccc;        /* Borde gris clarito y delgado */
+    border-radius: 5px;            /* Redondea las esquinas de las casillas */
+}
+
+/* Estilo por defecto de todos los botones */
+button {
+    padding: 10px 10px;            /* Espacio interno (arriba/abajo e izquierda/derecha) */
+    background-color: #442525;     /* Color de fondo del botón (marrón oscuro) */
+    color: #fff;                   /* Color del texto del botón (blanco) */
+    border: none;                  /* Le quito el borde feo y gris que los botones traen por defecto */
+    border-radius: 5px;            /* Redondea las esquinas del botón */
+    cursor: pointer;               /* Hace que el cursor cambie a la "manito" cuando paso el mouse por encima */
+    gap: 15 px;                    /* Nota: Esta propiedad no hace nada acá porque el botón no es flexbox, pero se deja quieta */
+}
+
+/* El efecto :hover se activa cuando pongo el puntero del mouse encima del botón */
+button:hover {
+    background-color: #5a2c2c;     /* Cambia a un color marrón un poco más claro para dar el efecto de que se puede presionar */
+    gap: 15 px;
+}
+
+/* NOTA PARA MÍ: Estilo para la cajita de resultados que aparecerá vacía en el HTML */
+#resultado {
+    margin-top: 20px;              /* Separa el bloque de resultados de los botones de arriba */
+    font-size: 1.1rem;             /* Agranda un poquitico el tamaño del texto */
+    text-align: center;            /* Centra los textos que se inyecten aquí */
+}
+
+/* Esta clase la inyectará JavaScript dinámicamente cuando el usuario le dé a "Calcular" */
+.tarjeta-resultado {
+    background-color: #fff;        /* Fondo blanco para que resalte sobre el fondo gris de la página */
+    padding: 15px 25px;            /* Espaciado interno para que el contenido respire */
+    border-radius: 8px;            /* Bordes suavizados y redondeados */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Efecto de sombra suave para dar sensación de que flota */
+    border-left: 5px solid #442525;          /* Línea gruesa decorativa en el borde izquierdo con el color del botón */
+}
+
+/* Ajuste específico para el título pequeño dentro de la tarjeta de resultados */
+.tarjeta-resultado h3 {
+    margin-top: 0;                 /* Le quito el espacio de arriba para que no empuje el contenido de la tarjeta hacia abajo */
+    color: #442525;                /* Mismo color marrón para mantener la estética */
+}
+
+
+/* NOTA PARA MI Y EL PROFE: AQUI ME TOCO INVESTIGAR PRACTICAMENTE TODO PERO TAMBIEN 
+ME GUIE DE LA CLASE ANTERIOR Y EL EJERCICIO, LUEGO DE HACERLO Y CUANDO ESTUVO
+BIEN LE METI EL CODIGO A LA IA PARA QUE ME COMENTARA LAS COSAS QUE ME FALTABAN, PARA
+QUE ME QUERE COMO SI FUESE UN CUADERNO Y PODER ESTUDIAR DESPUES O CUANDO VAYA A HACER UN TRABAJO 
+NUEVO GUIARME DE ESTE CODIGO */
+
+/* NOTA ADICIONAL, EN EL HMTL NO SE PUEDE COMENTAR PORQUE SALE EN LA PAGINA ENTONCES SE AGREGA ACA:
+AQUI SIMPLEMENTE PUSE EL ! Y SE ARMA LA ESTRUCTURA BASICA DE UN HTML,
+O HTML:5, SIMPLEMENTE ME GUIE DE LAS TAREAS ANTERIORES, E INVESTIGUE UN POCO DE ONCLICK, LO DEL <DIV>
+Y LOS INPUTS,  PARA PODER INGRSAR VALORES Y LLEVARLOS AL INDEX.JS. */
